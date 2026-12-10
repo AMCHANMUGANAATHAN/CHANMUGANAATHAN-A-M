@@ -36,6 +36,4 @@ I'm interested in **Digital Design, RTL Design, Design Verification, and Embedde
 - Computer Architecture
 - Verilog HDL and simulation
 
----
 
-*Always learning, building, and improving.*
